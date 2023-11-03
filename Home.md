@@ -1,3 +1,5 @@
+# Applications For Monomial Deciders
+
 Welcome to the Applications For Monomial Deciders wiki!
 
 This wiki is intended to elaborate and provide insight into the article, "Applications For Monomial Deciders".
@@ -27,3 +29,4 @@ This wiki is intended to elaborate and provide insight into the article, "Applic
 ## 12. The Fibonacci Decider
 
 ## 13. The Fibonacci Picking Function
+
