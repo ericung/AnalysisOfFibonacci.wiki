@@ -4,6 +4,11 @@ Welcome to the Applications For Monomial Deciders wiki!
 
 This wiki is intended to elaborate and provide insight into the article, "Applications For Monomial Deciders".
 
+Good analysis should do the following:
+1. It should uncover new methods and techniques.
+2. It should uncover new connections and applications for different fields of study, not just mathematics.
+3. Lastly, it should give meaning and intuition to numbers and symbols.
+
 ## 1. Starting With A Theorem Of Infiniteness
 
 ## 2. Mapping Out Worlds
