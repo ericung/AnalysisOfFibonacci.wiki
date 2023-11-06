@@ -27,6 +27,8 @@ Good analysis should do the following:
 
 ## 9. Fibonacci
 
+It is here that I can come back to the Fibonacci sequence and show why given a minimum length in the sequence, we can form a basis of inferrence.
+
 ## 10. Analysis Of Parity In Fibonacci
 
 ## 11. Redrawing the Fibonacci Sequence
