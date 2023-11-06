@@ -1,15 +1,15 @@
 # Applications For Monomial Deciders
 
-Welcome to the Applications For Monomial Deciders wiki!
+Welcome to the Applications for Monomial Deciders wiki!
 
-This wiki is intended to elaborate and provide insight into the article, "Applications For Monomial Deciders".
+This wiki is intended to elaborate and provide insight into the article, "Applications for Monomial Deciders".
 
 Good analysis should do the following:
 1. It should uncover new methods and techniques.
 2. It should uncover new connections and applications for different fields of study - not just mathematics.
 3. Lastly, it should give meaning and intuition to numbers, symbols, and equations.
 
-## 1. Starting With A Theorem Of Infiniteness
+## 1. Starting With a Theorem of Infiniteness
 
 ## 2. Mapping Out Worlds
 
@@ -27,7 +27,7 @@ Good analysis should do the following:
 
 ## 9. Fibonacci
 
-It is here that I can come back to the Fibonacci sequence and show why given a minimum length in the sequence, we can form a basis of inferrence.
+It is here that I can come back to the Fibonacci sequence and show why given a minimum length in the sequence, we can form a basis of inference.
 
 ## 10. Analysis Of Parity In Fibonacci
 
