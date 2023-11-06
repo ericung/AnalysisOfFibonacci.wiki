@@ -37,7 +37,7 @@ A set of generator functions seen in algebraic geometry can be used to represent
 
 ## 12. The Fibonacci Decider
 
-Using what we know above, given a set of generators, we can apply it to decision problems as well. A set of deciders are necessary to show a problem to be true.
+Using what we know above, given a set of generators, we can apply it to decision problems as well. A set of decision functions are necessary to form a decider which shows that it verifies a problem.
 
 ## 13. The Fibonacci Picking Function
 
