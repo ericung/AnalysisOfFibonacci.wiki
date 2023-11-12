@@ -40,4 +40,8 @@ A set of generator functions seen in algebraic geometry can be used to represent
 Using what we know above, given a set of generators, we can apply it to decision problems as well. A set of decision functions are necessary to form a decider which shows that it verifies a problem.
 
 ## 13. The Fibonacci Picking Function
+
+Notice that the left hand side of the equation has two positive nodes instead of two negative nodes. The fibonacci picking function will be analyzed even furthur in the article, [Inferrable Languages](https://github.com/ericung/InferrableLanguages).
+
 *I find that the harder I work, the more luck I seem to have.* - Thomas Jefferson
+
