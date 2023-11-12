@@ -1,0 +1,1 @@
+# Applications For Monomial Deciders
